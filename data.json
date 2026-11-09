@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated": "2026-11-02",
+  "generated": "2026-11-09",
   "source": "NIH RePORTER API v2 (active K-series, kidney study-population filter)",
   "snapshot_note": "Active career-development (K) awards where kidney disease is the study focus or study population (comorbidity studies in CKD/dialysis/transplant cohorts are included; incidental kidney mentions and pure kidney-cancer/urology are excluded). Subarea and clinical/non-clinical labels are first-pass algorithmic classifications.",
   "application_pdf_note": "NIH does not publish full grant applications publicly (FOIA-only); each award links to its NIH RePORTER record with the public abstract.",
-  "universe_total_active": 222,
+  "universe_total_active": 224,
   "n_institutions": 78,
-  "total_current_year_award_usd": 36605125,
-  "prev_generated": "2026-10-26",
-  "n_new_this_refresh": 1
+  "total_current_year_award_usd": 36960567,
+  "prev_generated": "2026-11-02",
+  "n_new_this_refresh": 2
  },
  "stats": {
   "by_mechanism": {
-   "K23": 100,
-   "K08": 51,
+   "K23": 101,
+   "K08": 52,
    "K01": 49,
    "K24": 8,
    "K99": 8,
@@ -24,7 +24,7 @@
   },
   "by_subarea": {
    "CKD progression": 47,
-   "Acute kidney injury": 38,
+   "Acute kidney injury": 40,
    "Transplant": 34,
    "Glomerular disease": 28,
    "ESKD / Dialysis": 17,
@@ -36,13 +36,13 @@
   },
   "by_clinical": {
    "Observational / clinical": 106,
-   "Non-clinical / basic": 71,
-   "Clinical trial": 42,
+   "Non-clinical / basic": 72,
+   "Clinical trial": 43,
    "Clinical (other)": 3
   },
   "by_institute": {
-   "NIDDK": 160,
-   "NHLBI": 26,
+   "NIDDK": 161,
+   "NHLBI": 27,
    "NIA": 10,
    "NIAID": 8,
    "NIAMS": 3,
@@ -57,9 +57,9 @@
    "FIC": 1
   },
   "by_fiscal_year": {
-   "2026": 146,
-   "2025": 39,
-   "2024": 37
+   "2026": 145,
+   "2024": 41,
+   "2025": 38
   }
  },
  "institutions": [
@@ -120,11 +120,25 @@
    "nonclinical": 0
   },
   {
+   "name": "MASSACHUSETTS GENERAL HOSPITAL",
+   "state": "MA",
+   "total": 6,
+   "clinical": 4,
+   "nonclinical": 2
+  },
+  {
    "name": "STANFORD UNIVERSITY",
    "state": "CA",
    "total": 6,
    "clinical": 5,
    "nonclinical": 1
+  },
+  {
+   "name": "UNIVERSITY OF COLORADO DENVER",
+   "state": "CO",
+   "total": 6,
+   "clinical": 3,
+   "nonclinical": 3
   },
   {
    "name": "UNIVERSITY OF MICHIGAN AT ANN ARBOR",
@@ -162,25 +176,11 @@
    "nonclinical": 0
   },
   {
-   "name": "MASSACHUSETTS GENERAL HOSPITAL",
-   "state": "MA",
-   "total": 5,
-   "clinical": 4,
-   "nonclinical": 1
-  },
-  {
    "name": "UNIVERSITY OF CALIFORNIA, SAN DIEGO",
    "state": "CA",
    "total": 5,
    "clinical": 5,
    "nonclinical": 0
-  },
-  {
-   "name": "UNIVERSITY OF COLORADO DENVER",
-   "state": "CO",
-   "total": 5,
-   "clinical": 2,
-   "nonclinical": 3
   },
   {
    "name": "YALE UNIVERSITY",
@@ -613,7 +613,7 @@
  "states": {
   "NY": 30,
   "CA": 24,
-  "MA": 22,
+  "MA": 23,
   "PA": 18,
   "MD": 11,
   "NC": 10,
@@ -623,9 +623,9 @@
   "TX": 7,
   "AL": 7,
   "MI": 6,
+  "CO": 6,
   "IN": 6,
   "FL": 6,
-  "CO": 5,
   "CT": 5,
   "WI": 5,
   "OR": 4,
@@ -651,11 +651,6 @@
    "subs": "Transplant"
   },
   {
-   "name": "Flythe JE",
-   "count": 2,
-   "subs": "Transplant"
-  },
-  {
    "name": "CRIC Study Investigators",
    "count": 2,
    "subs": "CKD progression"
@@ -674,11 +669,6 @@
    "name": "Bjornstad P",
    "count": 2,
    "subs": "Pediatric nephrology"
-  },
-  {
-   "name": "Kiryluk K",
-   "count": 2,
-   "subs": "CKD progression"
   },
   {
    "name": "Saraf SL",
@@ -1634,11 +1624,11 @@
    "pubs": 0
   },
   {
-   "num": "5K23DK125529-05",
+   "num": "5K23DK125529-04",
    "core": "K23DK125529",
    "ac": "K23",
-   "fy": 2025,
-   "amt": 192217,
+   "fy": 2024,
+   "amt": 192240,
    "org": "UNIVERSITY OF MICHIGAN AT ANN ARBOR",
    "st": "MI",
    "city": "ANN ARBOR",
@@ -1653,7 +1643,7 @@
    "t": "Defining the molecular landscape of hyperfiltration-mediated glomerular injury using kidney allografts as a model system",
    "sub": "Transplant",
    "cl": "Observational / clinical",
-   "id": 11000309,
+   "id": 10756142,
    "foa": "PA-20-205",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2021,
@@ -2388,10 +2378,10 @@
    "pubs": 4
   },
   {
-   "num": "5K23DK127252-03",
+   "num": "5K23DK127252-04",
    "core": "K23DK127252",
    "ac": "K23",
-   "fy": 2024,
+   "fy": 2025,
    "amt": 185976,
    "org": "UNIVERSITY OF CHICAGO",
    "st": "IL",
@@ -2407,7 +2397,7 @@
    "t": "Mechanisms of disordered citrate and oxalate excretion in nephrolithiasis",
    "sub": "Stones / Electrolytes",
    "cl": "Observational / clinical",
-   "id": 10836459,
+   "id": 11081754,
    "foa": "PA-20-206",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2022,
@@ -2752,6 +2742,33 @@
    "pubs": 0
   },
   {
+   "num": "5K23HL151882-05",
+   "core": "K23HL151882",
+   "ac": "K23",
+   "fy": 2024,
+   "amt": 181118,
+   "org": "UNIVERSITY OF COLORADO DENVER",
+   "st": "CO",
+   "city": "Aurora",
+   "pi": "Nathan  Clendenen",
+   "pis": [
+    "Nathan  Clendenen"
+   ],
+   "po": [
+    "YEWON  CHEON"
+   ],
+   "ic": "NHLBI",
+   "t": "Optimizing pulsatility during cardiopulmonary bypass to reduce acute kidney injury",
+   "sub": "Acute kidney injury",
+   "cl": "Clinical trial",
+   "id": 10909850,
+   "foa": "PA-19-118",
+   "ss": "NHLBI Mentored Patient-Oriented Research Study Section[MPOR(JA)]",
+   "sy": 2020,
+   "new": true,
+   "pubs": 8
+  },
+  {
    "num": "1K23DK149459-01",
    "core": "K23DK149459",
    "ac": "K23",
@@ -3038,6 +3055,33 @@
    "pubs": 0
   },
   {
+   "num": "5K08DK124568-05",
+   "core": "K08DK124568",
+   "ac": "K08",
+   "fy": 2024,
+   "amt": 172800,
+   "org": "MASSACHUSETTS GENERAL HOSPITAL",
+   "st": "MA",
+   "city": "BOSTON",
+   "pi": "Petra  Simic",
+   "pis": [
+    "Petra  Simic"
+   ],
+   "po": [
+    "TRACY L RANKIN"
+   ],
+   "ic": "NIDDK",
+   "t": "Lysophosphatidic acid (LPA) is a novel FGF23 regulator in acute kidney injury.",
+   "sub": "Acute kidney injury",
+   "cl": "Non-clinical / basic",
+   "id": 10755684,
+   "foa": "PA-19-117",
+   "ss": "ZDK1-GRB-G(J2)",
+   "sy": 2020,
+   "new": true,
+   "pubs": 0
+  },
+  {
    "num": "1K08AR086331-01A1",
    "core": "K08AR086331",
    "ac": "K08",
@@ -3191,7 +3235,7 @@
    "foa": "PA-20-206",
    "ss": "Arthritis and Musculoskeletal and Skin Diseases Special Grants Study Section[AMS]",
    "sy": 2024,
-   "pubs": 11
+   "pubs": 3
   },
   {
    "num": "1K08HL179467-01A1",
@@ -3269,7 +3313,7 @@
    "foa": "PA-20-203",
    "ss": "ZDK1-GRB-G(J1)L",
    "sy": 2022,
-   "pubs": 0
+   "pubs": 3
   },
   {
    "num": "5K08DK132486-04",
@@ -3295,7 +3339,7 @@
    "foa": "PA-20-203",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2023,
-   "pubs": 0
+   "pubs": 1
   },
   {
    "num": "5K08DK125776-05",
@@ -4234,6 +4278,32 @@
    "pubs": 11
   },
   {
+   "num": "1K01DK144648-01",
+   "core": "K01DK144648",
+   "ac": "K01",
+   "fy": 2025,
+   "amt": 160887,
+   "org": "UNIVERSITY OF OKLAHOMA HLTH SCIENCES CTR",
+   "st": "OK",
+   "city": "OKLAHOMA CITY",
+   "pi": "Sarah Jane Miller",
+   "pis": [
+    "Sarah Jane Miller"
+   ],
+   "po": [
+    "TRACY L RANKIN"
+   ],
+   "ic": "NIDDK",
+   "t": "The function of injury-specific macrophages in acute kidney injury",
+   "sub": "Acute kidney injury",
+   "cl": "Non-clinical / basic",
+   "id": 11214243,
+   "foa": "PA-24-176",
+   "ss": "Fellowships in Kidney, Urology, and Hematology[DDK-G]",
+   "sy": 2025,
+   "pubs": 1
+  },
+  {
    "num": "1K08DK149410-01",
    "core": "K08DK149410",
    "ac": "K08",
@@ -4258,32 +4328,6 @@
    "ss": "Special Emphasis Panel[ZRG1 T12B-D (20)]",
    "sy": 2026,
    "pubs": 0
-  },
-  {
-   "num": "5K01DK144648-02",
-   "core": "K01DK144648",
-   "ac": "K01",
-   "fy": 2026,
-   "amt": 159386,
-   "org": "UNIVERSITY OF OKLAHOMA HLTH SCIENCES CTR",
-   "st": "OK",
-   "city": "OKLAHOMA CITY",
-   "pi": "Sarah Jane Miller",
-   "pis": [
-    "Sarah Jane Miller"
-   ],
-   "po": [
-    "TRACY L RANKIN"
-   ],
-   "ic": "NIDDK",
-   "t": "The function of injury-specific macrophages in acute kidney injury",
-   "sub": "Acute kidney injury",
-   "cl": "Non-clinical / basic",
-   "id": 11404981,
-   "foa": "PA-24-176",
-   "ss": "Fellowships in Kidney, Urology, and Hematology[DDK-G]",
-   "sy": 2025,
-   "pubs": 1
   },
   {
    "num": "1K01DK146251-01",
@@ -4725,7 +4769,7 @@
    "foa": "PA-24-254",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2025,
-   "pubs": 1
+   "pubs": 4
   },
   {
    "num": "5K01DK124443-05",
@@ -5066,10 +5110,10 @@
    "pubs": 0
   },
   {
-   "num": "5K23MD016448-04",
+   "num": "5K23MD016448-03",
    "core": "K23MD016448",
    "ac": "K23",
-   "fy": 2025,
+   "fy": 2024,
    "amt": 149191,
    "org": "MEDICAL COLLEGE OF WISCONSIN",
    "st": "WI",
@@ -5082,10 +5126,10 @@
     "GINA PATIENCE ROUSSOS"
    ],
    "ic": "NIMHD",
-   "t": "Mixed-Methods Study of Health-Related Social Needs in African American Adults with Chronic Kidney Disease and Type 2 Diabetes Mellitus",
+   "t": "Mixed-Methods Study of Multidimensional Adversity in Inner-City African American Adults with Chronic Kidney Disease and Type 2 Diabetes Mellitus",
    "sub": "CKD progression",
    "cl": "Clinical trial",
-   "id": 11076766,
+   "id": 10815636,
    "foa": "PA-20-205",
    "ss": "ZMD1-DRI(J1)1",
    "sy": 2022,
@@ -5222,10 +5266,10 @@
    "pubs": 0
   },
   {
-   "num": "5K01DK124357-05",
+   "num": "5K01DK124357-04",
    "core": "K01DK124357",
    "ac": "K01",
-   "fy": 2025,
+   "fy": 2024,
    "amt": 147722,
    "org": "UNIVERSITY OF PITTSBURGH AT PITTSBURGH",
    "st": "PA",
@@ -5241,7 +5285,7 @@
    "t": "The Role of MCP-1 in Tubular-to-Glomerular Crosstalk in Proteinuric Kidney Disease",
    "sub": "Glomerular disease",
    "cl": "Non-clinical / basic",
-   "id": 11081665,
+   "id": 10837040,
    "foa": "PAR-18-419",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2021,
@@ -5300,10 +5344,10 @@
    "pubs": 0
   },
   {
-   "num": "5K01DK126991-04",
+   "num": "5K01DK126991-05",
    "core": "K01DK126991",
    "ac": "K01",
-   "fy": 2024,
+   "fy": 2025,
    "amt": 145295,
    "org": "RESEARCH INST NATIONWIDE CHILDREN'S HOSP",
    "st": "OH",
@@ -5319,7 +5363,7 @@
    "t": "Defining the renal urothelium progenitor and its regulation during development and repair",
    "sub": "Pediatric nephrology",
    "cl": "Non-clinical / basic",
-   "id": 10848270,
+   "id": 11093476,
    "foa": "PAR-18-419",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2021,
@@ -5378,10 +5422,10 @@
    "pubs": 3
   },
   {
-   "num": "5K01DK128379-05",
+   "num": "5K01DK128379-04",
    "core": "K01DK128379",
    "ac": "K01",
-   "fy": 2025,
+   "fy": 2024,
    "amt": 143568,
    "org": "RESEARCH INST NATIONWIDE CHILDREN'S HOSP",
    "st": "OH",
@@ -5397,7 +5441,7 @@
    "t": "Contrasting roles for neutrophils and macrophages during acute pyelonephritis",
    "sub": "Acute kidney injury",
    "cl": "Non-clinical / basic",
-   "id": 11081780,
+   "id": 10837085,
    "foa": "PAR-18-419",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2021,
@@ -6285,7 +6329,6 @@
    "foa": "PA-20-188",
    "ss": "Obstetrics and Maternal-Fetal Biology Study Section[CHHD-B]",
    "sy": 2023,
-   "new": true,
    "pubs": 4
   },
   {
