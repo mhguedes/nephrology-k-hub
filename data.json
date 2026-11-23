@@ -1,18 +1,18 @@
 {
  "meta": {
-  "generated": "2026-11-16",
+  "generated": "2026-11-23",
   "source": "NIH RePORTER API v2 (active K-series, kidney study-population filter)",
   "snapshot_note": "Active career-development (K) awards where kidney disease is the study focus or study population (comorbidity studies in CKD/dialysis/transplant cohorts are included; incidental kidney mentions and pure kidney-cancer/urology are excluded). Subarea and clinical/non-clinical labels are first-pass algorithmic classifications.",
   "application_pdf_note": "NIH does not publish full grant applications publicly (FOIA-only); each award links to its NIH RePORTER record with the public abstract.",
-  "universe_total_active": 224,
-  "n_institutions": 77,
-  "total_current_year_award_usd": 36819356,
-  "prev_generated": "2026-11-09",
+  "universe_total_active": 225,
+  "n_institutions": 78,
+  "total_current_year_award_usd": 37233724,
+  "prev_generated": "2026-11-16",
   "n_new_this_refresh": 1
  },
  "stats": {
   "by_mechanism": {
-   "K23": 100,
+   "K23": 101,
    "K08": 53,
    "K01": 49,
    "K24": 8,
@@ -26,7 +26,7 @@
    "CKD progression": 47,
    "Acute kidney injury": 40,
    "Transplant": 35,
-   "Glomerular disease": 27,
+   "Glomerular disease": 28,
    "ESKD / Dialysis": 17,
    "Hypertension": 15,
    "Pediatric nephrology": 14,
@@ -35,13 +35,13 @@
    "Stones / Electrolytes": 8
   },
   "by_clinical": {
-   "Observational / clinical": 105,
+   "Observational / clinical": 107,
    "Non-clinical / basic": 72,
-   "Clinical trial": 44,
+   "Clinical trial": 43,
    "Clinical (other)": 3
   },
   "by_institute": {
-   "NIDDK": 160,
+   "NIDDK": 161,
    "NHLBI": 27,
    "NIA": 10,
    "NIAID": 8,
@@ -57,7 +57,7 @@
    "FIC": 1
   },
   "by_fiscal_year": {
-   "2026": 145,
+   "2026": 146,
    "2025": 41,
    "2024": 37,
    "2027": 1
@@ -205,6 +205,13 @@
    "nonclinical": 2
   },
   {
+   "name": "LURIE CHILDREN'S HOSPITAL OF CHICAGO",
+   "state": "IL",
+   "total": 4,
+   "clinical": 2,
+   "nonclinical": 2
+  },
+  {
    "name": "OREGON HEALTH & SCIENCE UNIVERSITY",
    "state": "OR",
    "total": 4,
@@ -240,13 +247,6 @@
    "nonclinical": 1
   },
   {
-   "name": "LURIE CHILDREN'S HOSPITAL OF CHICAGO",
-   "state": "IL",
-   "total": 3,
-   "clinical": 1,
-   "nonclinical": 2
-  },
-  {
    "name": "RESEARCH INST NATIONWIDE CHILDREN'S HOSP",
    "state": "OH",
    "total": 3,
@@ -273,13 +273,6 @@
    "total": 3,
    "clinical": 2,
    "nonclinical": 1
-  },
-  {
-   "name": "UNIVERSITY OF ROCHESTER",
-   "state": "NY",
-   "total": 3,
-   "clinical": 1,
-   "nonclinical": 2
   },
   {
    "name": "UNIVERSITY OF WISCONSIN-MADISON",
@@ -354,6 +347,13 @@
   {
    "name": "UNIVERSITY OF MIAMI SCHOOL OF MEDICINE",
    "state": "FL",
+   "total": 2,
+   "clinical": 1,
+   "nonclinical": 1
+  },
+  {
+   "name": "UNIVERSITY OF ROCHESTER",
+   "state": "NY",
    "total": 2,
    "clinical": 1,
    "nonclinical": 1
@@ -476,6 +476,13 @@
    "total": 1,
    "clinical": 1,
    "nonclinical": 0
+  },
+  {
+   "name": "UNIVERSITY OF ARIZONA",
+   "state": "AZ",
+   "total": 1,
+   "clinical": 0,
+   "nonclinical": 1
   },
   {
    "name": "UNIVERSITY OF ARKANSAS AT FAYETTEVILLE",
@@ -605,15 +612,15 @@
   }
  ],
  "states": {
-  "NY": 31,
+  "NY": 30,
   "CA": 24,
   "MA": 23,
   "PA": 19,
   "MD": 11,
   "NC": 10,
   "OH": 10,
+  "IL": 10,
   "WA": 9,
-  "IL": 9,
   "TX": 7,
   "AL": 7,
   "MI": 6,
@@ -631,6 +638,7 @@
   "KS": 1,
   "OK": 1,
   "DC": 1,
+  "AZ": 1,
   "NH": 1,
   "MO": 1,
   "NM": 1,
@@ -641,6 +649,16 @@
   {
    "name": "McAdams-DeMarco MA",
    "count": 4,
+   "subs": "Transplant"
+  },
+  {
+   "name": "Charytan DM",
+   "count": 2,
+   "subs": "CKD progression"
+  },
+  {
+   "name": "Flythe JE",
+   "count": 2,
    "subs": "Transplant"
   },
   {
@@ -664,7 +682,17 @@
    "subs": "Pediatric nephrology"
   },
   {
+   "name": "Kiryluk K",
+   "count": 2,
+   "subs": "CKD progression"
+  },
+  {
    "name": "Saraf SL",
+   "count": 2,
+   "subs": "Glomerular disease"
+  },
+  {
+   "name": "Arroyo JP",
    "count": 2,
    "subs": "Glomerular disease"
   },
@@ -725,7 +753,6 @@
    "foa": "PA-24-182",
    "ss": "Special Emphasis Panel[ZRG1 T36A-X (20)]",
    "sy": 2026,
-   "new": true,
    "pubs": 0
   },
   {
@@ -1012,7 +1039,7 @@
    "foa": "PA-20-206",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2024,
-   "pubs": 9
+   "pubs": 10
   },
   {
    "num": "5K23AI163359-06",
@@ -1119,6 +1146,32 @@
    "pubs": 0
   },
   {
+   "num": "5K23DK123413-05",
+   "core": "K23DK123413",
+   "ac": "K23",
+   "fy": 2024,
+   "amt": 196542,
+   "org": "UNIVERSITY OF MICHIGAN AT ANN ARBOR",
+   "st": "MI",
+   "city": "ANN ARBOR",
+   "pi": "Andrea L Oliverio",
+   "pis": [
+    "Andrea L Oliverio"
+   ],
+   "po": [
+    "RAQUEL CHARLES GREER"
+   ],
+   "ic": "NIDDK",
+   "t": "Developing a decision aid for reproductive health for women with kidney disease",
+   "sub": "Hypertension",
+   "cl": "Clinical trial",
+   "id": 10846602,
+   "foa": "PA-19-118",
+   "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
+   "sy": 2020,
+   "pubs": 0
+  },
+  {
    "num": "5K23DK128567-05",
    "core": "K23DK128567",
    "ac": "K23",
@@ -1194,7 +1247,7 @@
    "foa": "PA-20-206",
    "ss": "ZDK1-GRB-G(M1)L",
    "sy": 2021,
-   "pubs": 11
+   "pubs": 8
   },
   {
    "num": "5K23DK133677-04",
@@ -1246,7 +1299,7 @@
    "foa": "PA-24-185",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2025,
-   "pubs": 1
+   "pubs": 2
   },
   {
    "num": "5K23HL173650-02",
@@ -1665,6 +1718,32 @@
    "pubs": 0
   },
   {
+   "num": "5K23DK127248-05",
+   "core": "K23DK127248",
+   "ac": "K23",
+   "fy": 2026,
+   "amt": 192165,
+   "org": "BRIGHAM AND WOMEN'S HOSPITAL",
+   "st": "MA",
+   "city": "BOSTON",
+   "pi": "Katherine Scovner Ravi",
+   "pis": [
+    "Katherine Scovner Ravi"
+   ],
+   "po": [
+    "RAQUEL CHARLES GREER"
+   ],
+   "ic": "NIDDK",
+   "t": "Association of Dialysate Bicarbonate with Hemodynamic Instability and Arrhythmia",
+   "sub": "ESKD / Dialysis",
+   "cl": "Observational / clinical",
+   "id": 11332806,
+   "foa": "PA-20-206",
+   "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
+   "sy": 2022,
+   "pubs": 0
+  },
+  {
    "num": "5K23DK140602-03",
    "core": "K23DK140602",
    "ac": "K23",
@@ -1766,7 +1845,7 @@
    "foa": "PA-19-122",
    "ss": "Allergy, Immunology, and Transplantation Research Committee[AITC]",
    "sy": 2022,
-   "pubs": 305
+   "pubs": 306
   },
   {
    "num": "5K23DK128657-04",
@@ -1974,7 +2053,34 @@
    "foa": "PA-19-119",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2021,
-   "pubs": 0
+   "pubs": 34
+  },
+  {
+   "num": "5K23DK125670-05",
+   "core": "K23DK125670",
+   "ac": "K23",
+   "fy": 2024,
+   "amt": 190080,
+   "org": "LURIE CHILDREN'S HOSPITAL OF CHICAGO",
+   "st": "IL",
+   "city": "CHICAGO",
+   "pi": "David  Chu",
+   "pis": [
+    "David  Chu"
+   ],
+   "po": [
+    "RAQUEL CHARLES GREER"
+   ],
+   "ic": "NIDDK",
+   "t": "Improving Kidney Health Assessment in Young Patients with Spina Bifida",
+   "sub": "Glomerular disease",
+   "cl": "Observational / clinical",
+   "id": 10820460,
+   "foa": "PA-19-119",
+   "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
+   "sy": 2020,
+   "new": true,
+   "pubs": 31
   },
   {
    "num": "5K23DK138320-03",
@@ -2130,7 +2236,7 @@
    "foa": "PA-20-205",
    "ss": "Clinical Aging Study Section[NIA-C]",
    "sy": 2021,
-   "pubs": 20
+   "pubs": 0
   },
   {
    "num": "1K23HL185902-01",
@@ -2156,7 +2262,7 @@
    "foa": "PA-24-184",
    "ss": "Special Emphasis Panel[ZRG1 F12B-G (20)]",
    "sy": 2026,
-   "pubs": 0
+   "pubs": 1
   },
   {
    "num": "5K23DK132459-05",
@@ -2286,7 +2392,7 @@
    "foa": "PA-20-205",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2024,
-   "pubs": 0
+   "pubs": 1
   },
   {
    "num": "5K23DK136930-04",
@@ -2390,7 +2496,7 @@
    "foa": "PA-19-119",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2020,
-   "pubs": 17
+   "pubs": 14
   },
   {
    "num": "5K23DK129777-05",
@@ -2468,7 +2574,7 @@
    "foa": "PA-19-119",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2020,
-   "pubs": 20
+   "pubs": 21
   },
   {
    "num": "5K23DK135844-04",
@@ -2624,7 +2730,7 @@
    "foa": "PA-20-206",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2024,
-   "pubs": 1
+   "pubs": 2
   },
   {
    "num": "7K23DK133729-04",
@@ -2936,7 +3042,7 @@
    "foa": "PA-24-182",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2025,
-   "pubs": 2
+   "pubs": 0
   },
   {
    "num": "5K08DK134762-04",
@@ -2962,7 +3068,7 @@
    "foa": "PA-20-203",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2023,
-   "pubs": 12
+   "pubs": 0
   },
   {
    "num": "1K08DK143346-01A1",
@@ -3014,7 +3120,7 @@
    "foa": "PA-19-117",
    "ss": "ZDK1-GRB-G(J2)",
    "sy": 2020,
-   "pubs": 12
+   "pubs": 0
   },
   {
    "num": "1K08AR086331-01A1",
@@ -3092,7 +3198,7 @@
    "foa": "PA-24-185",
    "ss": "Fellowships in Kidney, Urology, and Hematology[DDK-G]",
    "sy": 2025,
-   "pubs": 1
+   "pubs": 2
   },
   {
    "num": "5K08AG065520-05",
@@ -3118,7 +3224,7 @@
    "foa": "PA-19-117",
    "ss": "ZAG1-ZIJ-7(O1)",
    "sy": 2020,
-   "pubs": 1
+   "pubs": 0
   },
   {
    "num": "5K23DK128573-05",
@@ -3144,7 +3250,7 @@
    "foa": "PA-20-206",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2021,
-   "pubs": 2
+   "pubs": 3
   },
   {
    "num": "5K23AR084608-04",
@@ -3170,7 +3276,7 @@
    "foa": "PA-20-206",
    "ss": "Arthritis and Musculoskeletal and Skin Diseases Special Grants Study Section[AMS]",
    "sy": 2024,
-   "pubs": 17
+   "pubs": 0
   },
   {
    "num": "1K08HL179467-01A1",
@@ -3352,7 +3458,7 @@
    "foa": "PA-20-199",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2021,
-   "pubs": 38
+   "pubs": 39
   },
   {
    "num": "5K08DK124685-05",
@@ -3482,7 +3588,7 @@
    "foa": "PA-20-203",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2025,
-   "pubs": 3
+   "pubs": 4
   },
   {
    "num": "5K08DK119535-05",
@@ -3508,7 +3614,7 @@
    "foa": "PA-19-117",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2020,
-   "pubs": 22
+   "pubs": 23
   },
   {
    "num": "5K23DK134756-04",
@@ -3560,7 +3666,7 @@
    "foa": "PA-20-203",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2021,
-   "pubs": 13
+   "pubs": 14
   },
   {
    "num": "5K08DK138280-03",
@@ -3586,7 +3692,7 @@
    "foa": "PA-20-203",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2024,
-   "pubs": 3
+   "pubs": 4
   },
   {
    "num": "5K23HL157554-05",
@@ -4054,7 +4160,7 @@
    "foa": "PA-20-205",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK(M1)-1-D]",
    "sy": 2022,
-   "pubs": 36
+   "pubs": 37
   },
   {
    "num": "5K01HL179491-02",
@@ -4133,32 +4239,6 @@
    "ss": "Fellowships in Kidney, Urology, and Hematology[DDK-G]",
    "sy": 2025,
    "pubs": 0
-  },
-  {
-   "num": "5K01NR021272-03",
-   "core": "K01NR021272",
-   "ac": "K01",
-   "fy": 2026,
-   "amt": 161292,
-   "org": "STATE UNIVERSITY OF NEW YORK AT BUFFALO",
-   "st": "NY",
-   "city": "AMHERST",
-   "pi": "Daniel Jackson Smith",
-   "pis": [
-    "Daniel Jackson Smith"
-   ],
-   "po": [
-    "NADRA  TYUS"
-   ],
-   "ic": "NINR",
-   "t": "High Heat and Human Health: The Impacts of Heatwaves on Kidney Disease and Data Driven Solutions (The 4H Proposal)",
-   "sub": "Acute kidney injury",
-   "cl": "Clinical trial",
-   "id": 11370021,
-   "foa": "PA-20-190",
-   "ss": "Nursing Science Review Committee[NRRC(89)]",
-   "sy": 2024,
-   "pubs": 4
   },
   {
    "num": "1K01DK147422-01",
@@ -4314,7 +4394,7 @@
    "foa": "PA-20-203",
    "ss": "ZDK1-GRB-G(M1)",
    "sy": 2023,
-   "pubs": 18
+   "pubs": 19
   },
   {
    "num": "5K08DK135931-04",
@@ -4340,7 +4420,7 @@
    "foa": "PA-20-203",
    "ss": "ZDK1-GRB-G(J1)",
    "sy": 2023,
-   "pubs": 13
+   "pubs": 14
   },
   {
    "num": "5K08DK124658-05",
@@ -4418,7 +4498,7 @@
    "foa": "PA-21-268",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2020,
-   "pubs": 14
+   "pubs": 15
   },
   {
    "num": "1K08DK149197-01",
@@ -4470,7 +4550,7 @@
    "foa": "PA-19-119",
    "ss": "NHLBI Mentored Patient-Oriented Research Study Section[MPOR(MA)]",
    "sy": 2020,
-   "pubs": 81
+   "pubs": 82
   },
   {
    "num": "5K01DK125616-04",
@@ -4522,7 +4602,7 @@
    "foa": "PA-20-203",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2024,
-   "pubs": 2
+   "pubs": 4
   },
   {
    "num": "5K08DK137042-02",
@@ -4681,6 +4761,32 @@
    "pubs": 20
   },
   {
+   "num": "7K01DK126792-05",
+   "core": "K01DK126792",
+   "ac": "K01",
+   "fy": 2025,
+   "amt": 153846,
+   "org": "UNIVERSITY OF ARIZONA",
+   "st": "AZ",
+   "city": "TUCSON",
+   "pi": "Jing O. Wu",
+   "pis": [
+    "Jing O. Wu"
+   ],
+   "po": [
+    "TRACY L RANKIN"
+   ],
+   "ic": "NIDDK",
+   "t": "Novel Mechanisms Regulating Renal Perfusion and Kidney Redox Biology: Role in Salt Sensitive Hypertension",
+   "sub": "Hypertension",
+   "cl": "Non-clinical / basic",
+   "id": 11280843,
+   "foa": "PA-24-254",
+   "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
+   "sy": 2025,
+   "pubs": 0
+  },
+  {
    "num": "5K01DK124443-05",
    "core": "K01DK124443",
    "ac": "K01",
@@ -4707,32 +4813,6 @@
    "pubs": 0
   },
   {
-   "num": "5K01DK126792-04",
-   "core": "K01DK126792",
-   "ac": "K01",
-   "fy": 2024,
-   "amt": 153846,
-   "org": "UNIVERSITY OF ROCHESTER",
-   "st": "NY",
-   "city": "ROCHESTER",
-   "pi": "Jing O. Wu",
-   "pis": [
-    "Jing O. Wu"
-   ],
-   "po": [
-    "TRACY L RANKIN"
-   ],
-   "ic": "NIDDK",
-   "t": "Novel Mechanisms Regulating Renal Perfusion and Kidney Redox Biology: Role in Salt Sensitive Hypertension",
-   "sub": "Hypertension",
-   "cl": "Non-clinical / basic",
-   "id": 10745349,
-   "foa": "PAR-18-419",
-   "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
-   "sy": 2021,
-   "pubs": 1
-  },
-  {
    "num": "5K01DK139400-03",
    "core": "K01DK139400",
    "ac": "K01",
@@ -4756,7 +4836,7 @@
    "foa": "PA-20-176",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2024,
-   "pubs": 4
+   "pubs": 5
   },
   {
    "num": "5K08DK134761-03",
@@ -5201,6 +5281,32 @@
    "pubs": 0
   },
   {
+   "num": "5K01NR021272-03",
+   "core": "K01NR021272",
+   "ac": "K01",
+   "fy": 2026,
+   "amt": 148072,
+   "org": "STATE UNIVERSITY OF NEW YORK AT BUFFALO",
+   "st": "NY",
+   "city": "AMHERST",
+   "pi": "Daniel Jackson Smith",
+   "pis": [
+    "Daniel Jackson Smith"
+   ],
+   "po": [
+    "NADRA  TYUS"
+   ],
+   "ic": "NINR",
+   "t": "High Heat and Human Health: The Impacts of Heatwaves on Kidney Disease and Data Driven Solutions (The 4H Proposal)",
+   "sub": "Acute kidney injury",
+   "cl": "Clinical trial",
+   "id": 11370021,
+   "foa": "PA-20-190",
+   "ss": "Nursing Science Review Committee[NRRC(89)]",
+   "sy": 2024,
+   "pubs": 5
+  },
+  {
    "num": "5K01DK124357-05",
    "core": "K01DK124357",
    "ac": "K01",
@@ -5302,7 +5408,7 @@
    "foa": "PAR-18-419",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2021,
-   "pubs": 7
+   "pubs": 5
   },
   {
    "num": "5K08HS028476-05",
@@ -5666,7 +5772,7 @@
    "foa": "PA-20-190",
    "ss": "ZDK1-GRB-G(O1)",
    "sy": 2023,
-   "pubs": 6
+   "pubs": 5
   },
   {
    "num": "5K01DK120790-05",
@@ -5744,7 +5850,7 @@
    "foa": "PA-20-205",
    "ss": "Acquired Immunodeficiency Syndrome Research Study Section[AIDS]",
    "sy": 2021,
-   "pubs": 54
+   "pubs": 55
   },
   {
    "num": "5K24HL171861-03",
@@ -5978,7 +6084,7 @@
    "foa": "PA-20-193",
    "ss": "NHLBI Mentored Patient-Oriented Research Study Section[MPOR(MA)]",
    "sy": 2022,
-   "pubs": 20
+   "pubs": 21
   },
   {
    "num": "5K24HL150235-05",
@@ -6082,7 +6188,7 @@
    "foa": "RFA-HL-23-007",
    "ss": "ZHL1-CSR-I(M1)",
    "sy": 2023,
-   "pubs": 5
+   "pubs": 6
   },
   {
    "num": "1K08DK142013-01A1",
@@ -6319,32 +6425,6 @@
    "pubs": 7
   },
   {
-   "num": "3K23DK127248-04S1",
-   "core": "K23DK127248",
-   "ac": "K23",
-   "fy": 2025,
-   "amt": 75600,
-   "org": "BRIGHAM AND WOMEN'S HOSPITAL",
-   "st": "MA",
-   "city": "BOSTON",
-   "pi": "Katherine Scovner Ravi",
-   "pis": [
-    "Katherine Scovner Ravi"
-   ],
-   "po": [
-    "RAQUEL CHARLES GREER"
-   ],
-   "ic": "NIDDK",
-   "t": "Association of Dialysate Bicarbonate with Hemodynamic Instability and Arrhythmia",
-   "sub": "ESKD / Dialysis",
-   "cl": "Clinical trial",
-   "id": 11258217,
-   "foa": "PA-20-272",
-   "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
-   "sy": 2022,
-   "pubs": 16
-  },
-  {
    "num": "3K23DK120811-05S1",
    "core": "K23DK120811",
    "ac": "K23",
@@ -6394,32 +6474,6 @@
    "foa": "PA-20-272",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2022,
-   "pubs": 14
-  },
-  {
-   "num": "3K23DK123413-05S1",
-   "core": "K23DK123413",
-   "ac": "K23",
-   "fy": 2024,
-   "amt": 75599,
-   "org": "UNIVERSITY OF MICHIGAN AT ANN ARBOR",
-   "st": "MI",
-   "city": "ANN ARBOR",
-   "pi": "Andrea L Oliverio",
-   "pis": [
-    "Andrea L Oliverio"
-   ],
-   "po": [
-    "RAQUEL CHARLES GREER"
-   ],
-   "ic": "NIDDK",
-   "t": "Developing a decision aid for reproductive health for women with kidney disease",
-   "sub": "Hypertension",
-   "cl": "Clinical trial",
-   "id": 11030544,
-   "foa": "PA-20-272",
-   "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
-   "sy": 2020,
    "pubs": 14
   },
   {
