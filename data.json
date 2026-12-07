@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "source": "NIH RePORTER API v2 (active K-series, kidney study-population filter)",
   "snapshot_note": "Active career-development (K) awards where kidney disease is the study focus or study population (comorbidity studies in CKD/dialysis/transplant cohorts are included; incidental kidney mentions and pure kidney-cancer/urology are excluded). Subarea and clinical/non-clinical labels are first-pass algorithmic classifications.",
   "application_pdf_note": "NIH does not publish full grant applications publicly (FOIA-only); each award links to its NIH RePORTER record with the public abstract.",
   "universe_total_active": 225,
   "n_institutions": 78,
-  "total_current_year_award_usd": 37233724,
-  "prev_generated": "2026-11-23",
+  "total_current_year_award_usd": 37236844,
+  "prev_generated": "2026-11-30",
   "n_new_this_refresh": 0
  },
  "stats": {
@@ -25,8 +25,8 @@
   "by_subarea": {
    "CKD progression": 47,
    "Acute kidney injury": 40,
-   "Transplant": 35,
-   "Glomerular disease": 28,
+   "Transplant": 34,
+   "Glomerular disease": 29,
    "ESKD / Dialysis": 17,
    "Hypertension": 15,
    "Pediatric nephrology": 14,
@@ -35,9 +35,9 @@
    "Stones / Electrolytes": 8
   },
   "by_clinical": {
-   "Observational / clinical": 107,
+   "Observational / clinical": 108,
    "Non-clinical / basic": 72,
-   "Clinical trial": 43,
+   "Clinical trial": 42,
    "Clinical (other)": 3
   },
   "by_institute": {
@@ -57,10 +57,10 @@
    "FIC": 1
   },
   "by_fiscal_year": {
-   "2026": 146,
-   "2025": 40,
-   "2024": 38,
-   "2027": 1
+   "2026": 139,
+   "2025": 41,
+   "2024": 37,
+   "2027": 8
   }
  },
  "institutions": [
@@ -653,7 +653,7 @@
   },
   {
    "name": "CRIC Study Investigators",
-   "count": 3,
+   "count": 2,
    "subs": "CKD progression"
   },
   {
@@ -672,7 +672,17 @@
    "subs": "Pediatric nephrology"
   },
   {
+   "name": "Kiryluk K",
+   "count": 2,
+   "subs": "CKD progression"
+  },
+  {
    "name": "Saraf SL",
+   "count": 2,
+   "subs": "Glomerular disease"
+  },
+  {
+   "name": "Arroyo JP",
    "count": 2,
    "subs": "Glomerular disease"
   }
@@ -757,11 +767,11 @@
    "pubs": 0
   },
   {
-   "num": "5K23DK139462-02",
+   "num": "5K23DK139462-03",
    "core": "K23DK139462",
    "ac": "K23",
-   "fy": 2026,
-   "amt": 207548,
+   "fy": 2027,
+   "amt": 206639,
    "org": "NEW YORK UNIVERSITY SCHOOL OF MEDICINE",
    "st": "NY",
    "city": "NEW YORK",
@@ -776,7 +786,7 @@
    "t": "Deep phenotyping of autonomic dysfunction in chronic kidney disease",
    "sub": "CKD progression",
    "cl": "Clinical trial",
-   "id": 11260225,
+   "id": 11482086,
    "foa": "PA-20-206",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2025,
@@ -887,11 +897,11 @@
    "pubs": 0
   },
   {
-   "num": "1K23DK141365-01A1",
+   "num": "5K23DK141365-02",
    "core": "K23DK141365",
    "ac": "K23",
-   "fy": 2026,
-   "amt": 201084,
+   "fy": 2027,
+   "amt": 199584,
    "org": "ALBERT EINSTEIN COLLEGE OF MEDICINE",
    "st": "NY",
    "city": "BRONX",
@@ -906,9 +916,9 @@
    "t": "The Role of Inflammation and Senescence in Kidney Injury in People with HIV",
    "sub": "Acute kidney injury",
    "cl": "Observational / clinical",
-   "id": 11328453,
+   "id": 11469392,
    "foa": "PA-24-185",
-   "ss": "Special Emphasis Panel[ZRG1 IIDA-R (83)]",
+   "ss": "Special Emphasis Panel[ZRG1-IIDA-R(83)]",
    "sy": 2026,
    "pubs": 3
   },
@@ -1329,32 +1339,6 @@
    "pubs": 32
   },
   {
-   "num": "1K23DK146149-01",
-   "core": "K23DK146149",
-   "ac": "K23",
-   "fy": 2026,
-   "amt": 194147,
-   "org": "BOSTON MEDICAL CENTER",
-   "st": "MA",
-   "city": "BOSTON",
-   "pi": "Katherine  Rizzolo",
-   "pis": [
-    "Katherine  Rizzolo"
-   ],
-   "po": [
-    "RAQUEL CHARLES GREER"
-   ],
-   "ic": "NIDDK",
-   "t": "First person storytelling: Improving kidney education for Spanish speakers with advanced kidney disease",
-   "sub": "Health services / Epi",
-   "cl": "Clinical trial",
-   "id": 11282675,
-   "foa": "PA-24-184",
-   "ss": "Special Emphasis Panel[ZRG1 F12B-G (20)]",
-   "sy": 2026,
-   "pubs": 0
-  },
-  {
    "num": "5K23HL171893-02",
    "core": "K23HL171893",
    "ac": "K23",
@@ -1485,28 +1469,28 @@
    "pubs": 0
   },
   {
-   "num": "1K23DK143377-01A1",
-   "core": "K23DK143377",
+   "num": "5K23DK146149-02",
+   "core": "K23DK146149",
    "ac": "K23",
-   "fy": 2026,
-   "amt": 192763,
-   "org": "UNIVERSITY OF WASHINGTON",
-   "st": "WA",
-   "city": "SEATTLE",
-   "pi": "Michael Louis Granda",
+   "fy": 2027,
+   "amt": 192672,
+   "org": "BOSTON MEDICAL CENTER",
+   "st": "MA",
+   "city": "BOSTON",
+   "pi": "Katherine  Rizzolo",
    "pis": [
-    "Michael Louis Granda"
+    "Katherine  Rizzolo"
    ],
    "po": [
     "RAQUEL CHARLES GREER"
    ],
    "ic": "NIDDK",
-   "t": "Applying novel imaging and transcriptomics to mechanisms of cirrhosis- related kidney dysfunction",
-   "sub": "Transplant",
-   "cl": "Observational / clinical",
-   "id": 11300894,
-   "foa": "PA-24-185",
-   "ss": "Special Emphasis Panel[ZRG1 F12B-G (20)]",
+   "t": "First person storytelling: Improving kidney education for Spanish speakers with advanced kidney disease",
+   "sub": "Health services / Epi",
+   "cl": "Clinical trial",
+   "id": 11479229,
+   "foa": "PA-24-184",
+   "ss": "Special Emphasis Panel[ZRG1-F12B-G(20)]",
    "sy": 2026,
    "pubs": 0
   },
@@ -1797,6 +1781,32 @@
    "pubs": 6
   },
   {
+   "num": "5K23DK143377-02",
+   "core": "K23DK143377",
+   "ac": "K23",
+   "fy": 2027,
+   "amt": 191249,
+   "org": "UNIVERSITY OF WASHINGTON",
+   "st": "WA",
+   "city": "SEATTLE",
+   "pi": "Michael Louis Granda",
+   "pis": [
+    "Michael Louis Granda"
+   ],
+   "po": [
+    "RAQUEL CHARLES GREER"
+   ],
+   "ic": "NIDDK",
+   "t": "Applying novel imaging and transcriptomics to mechanisms of cirrhosis- related kidney dysfunction",
+   "sub": "Glomerular disease",
+   "cl": "Observational / clinical",
+   "id": 11501360,
+   "foa": "PA-24-185",
+   "ss": "Special Emphasis Panel[ZRG1-F12B-G(20)]",
+   "sy": 2026,
+   "pubs": 0
+  },
+  {
    "num": "5K24AI144954-11",
    "core": "K24AI144954",
    "ac": "K24",
@@ -1901,11 +1911,11 @@
    "pubs": 0
   },
   {
-   "num": "5K23DK139465-02",
+   "num": "5K23DK139465-03",
    "core": "K23DK139465",
    "ac": "K23",
-   "fy": 2026,
-   "amt": 190772,
+   "fy": 2027,
+   "amt": 190781,
    "org": "UNIVERSITY OF WISCONSIN-MADISON",
    "st": "WI",
    "city": "MADISON",
@@ -1919,8 +1929,8 @@
    "ic": "NIDDK",
    "t": "Assessing the impact of cognitive biases on patient and provider willingness to accept imperfect kidneys for transplantation",
    "sub": "Transplant",
-   "cl": "Clinical trial",
-   "id": 11260191,
+   "cl": "Observational / clinical",
+   "id": 11468449,
    "foa": "PA-20-206",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2025,
@@ -4475,6 +4485,32 @@
    "pubs": 15
   },
   {
+   "num": "1K01DK147652-01",
+   "core": "K01DK147652",
+   "ac": "K01",
+   "fy": 2026,
+   "amt": 157105,
+   "org": "UNIVERSITY OF CALIFORNIA, SAN DIEGO",
+   "st": "CA",
+   "city": "LA JOLLA",
+   "pi": "Armin  Ahmadi",
+   "pis": [
+    "Armin  Ahmadi"
+   ],
+   "po": [
+    "TRACY L RANKIN"
+   ],
+   "ic": "NIDDK",
+   "t": "Investigating Mitochondrial DNA as a Biomarker and Therapeutic Target in Chronic Kidney Disease",
+   "sub": "CKD progression",
+   "cl": "Clinical trial",
+   "id": 11351923,
+   "foa": "PA-24-175",
+   "ss": "Special Emphasis Panel[ZRG1 F12B-G (20)]",
+   "sy": 2026,
+   "pubs": 0
+  },
+  {
    "num": "1K08DK149197-01",
    "core": "K08DK149197",
    "ac": "K08",
@@ -4969,10 +5005,10 @@
    "pubs": 7
   },
   {
-   "num": "5K02AG076883-04",
+   "num": "5K02AG076883-05",
    "core": "K02AG076883",
    "ac": "K02",
-   "fy": 2026,
+   "fy": 2027,
    "amt": 151740,
    "org": "NEW YORK UNIVERSITY SCHOOL OF MEDICINE",
    "st": "NY",
@@ -4988,7 +5024,7 @@
    "t": "Cognitive prehabilitation to prevent Alzheimer's disease after kidney transplantation",
    "sub": "Transplant",
    "cl": "Observational / clinical",
-   "id": 11231675,
+   "id": 11530801,
    "foa": "PA-20-174",
    "ss": "Career Development for Established Investigators and Conference Grants Study Section[AGCD-4]",
    "sy": 2022,
@@ -5149,32 +5185,6 @@
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2025,
    "pubs": 2
-  },
-  {
-   "num": "1K01DK147652-01",
-   "core": "K01DK147652",
-   "ac": "K01",
-   "fy": 2026,
-   "amt": 148596,
-   "org": "UNIVERSITY OF CALIFORNIA, SAN DIEGO",
-   "st": "CA",
-   "city": "LA JOLLA",
-   "pi": "Armin  Ahmadi",
-   "pis": [
-    "Armin  Ahmadi"
-   ],
-   "po": [
-    "TRACY L RANKIN"
-   ],
-   "ic": "NIDDK",
-   "t": "Investigating Mitochondrial DNA as a Biomarker and Therapeutic Target in Chronic Kidney Disease",
-   "sub": "CKD progression",
-   "cl": "Clinical trial",
-   "id": 11351923,
-   "foa": "PA-24-175",
-   "ss": "Special Emphasis Panel[ZRG1 F12B-G (20)]",
-   "sy": 2026,
-   "pubs": 0
   },
   {
    "num": "5K23NR020356-03",
@@ -5382,7 +5392,7 @@
    "foa": "PAR-18-419",
    "ss": "Kidney, Urologic and Hematologic Diseases D Study Section[DDK-D]",
    "sy": 2021,
-   "pubs": 5
+   "pubs": 1
   },
   {
    "num": "5K08HS028476-05",
@@ -5723,10 +5733,10 @@
    "pubs": 0
   },
   {
-   "num": "5K01DK128304-04",
+   "num": "5K01DK128304-05",
    "core": "K01DK128304",
    "ac": "K01",
-   "fy": 2026,
+   "fy": 2027,
    "amt": 130741,
    "org": "CASE WESTERN RESERVE UNIVERSITY",
    "st": "OH",
@@ -5742,7 +5752,7 @@
    "t": "Using transcriptomics and ex vivo organotypic models to discover mechanisms of APOL1-associated podocytopathies",
    "sub": "PKD / Genetic",
    "cl": "Non-clinical / basic",
-   "id": 11289358,
+   "id": 11466024,
    "foa": "PA-20-190",
    "ss": "ZDK1-GRB-G(O1)",
    "sy": 2023,
@@ -6009,10 +6019,10 @@
    "pubs": 0
   },
   {
-   "num": "5K01HL155235-04",
+   "num": "5K01HL155235-05",
    "core": "K01HL155235",
    "ac": "K01",
-   "fy": 2024,
+   "fy": 2025,
    "amt": 118030,
    "org": "EMORY UNIVERSITY",
    "st": "GA",
@@ -6028,7 +6038,7 @@
    "t": "N-methyl-D-aspartate receptors (NMDAr) participates in renal hemodynamic regulation and blood pressure homeostasis",
    "sub": "Hypertension",
    "cl": "Non-clinical / basic",
-   "id": 10764220,
+   "id": 11013827,
    "foa": "RFA-HL-19-026",
    "ss": "ZHL1-CSR-Z(O1)",
    "sy": 2021,
